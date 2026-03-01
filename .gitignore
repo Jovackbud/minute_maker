@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables
+.env
+.env.local
+
+# Project specific artifacts
+output/
+chunks/
+normalized.wav
+transcript_redacted.txt
+minutes.json
+minutes.docx
+
+# Encrypted audit log and key
+redaction_audit.enc
+.audit_key
+
+# Logs
+*.log
+redaction_audit.log
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

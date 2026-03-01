@@ -1,0 +1,58 @@
+{
+    "type": "object",
+    "properties": {
+        "date": {
+            "type": "string"
+        },
+        "start_time": {
+            "type": "string"
+        },
+        "end_time": {
+            "type": "string"
+        },
+        "attendees": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        },
+        "agenda": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        },
+        "summary": {
+            "type": "string"
+        },
+        "decisions": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        },
+        "action_items": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "task": {
+                        "type": "string"
+                    },
+                    "owner": {
+                        "type": "string"
+                    },
+                    "due_date": {
+                        "type": "string"
+                    }
+                }
+            }
+        }
+    },
+    "required": [
+        "date",
+        "start_time",
+        "attendees",
+        "summary"
+    ]
+}
